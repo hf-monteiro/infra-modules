@@ -38,11 +38,6 @@ variable "master-user" {
   description = "The username for the database master user."
 }
 
-# Master password for the database
-variable "master-pass" {
-  type        = string
-  description = "The password for the database master user."
-}
 
 # Security group for the database
 variable "security-group" {

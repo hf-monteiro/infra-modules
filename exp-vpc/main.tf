@@ -52,7 +52,7 @@ resource "aws_internet_gateway" "gw" {
 
 # Elastic IP for NAT Gateway - ensures internet access for private subnets
 resource "aws_eip" "nat_gateway_eip" {
-  vpc        = true
+  domain     = "vpc"
   depends_on = [aws_internet_gateway.gw] # Ensure IGW is created first
 }
 

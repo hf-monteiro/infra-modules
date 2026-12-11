@@ -4,7 +4,8 @@ This module provisions an AWS Simple Directory Service, suitable for integration
 
 #### Configuration Variables
 
-- **name**: (Required) Specifies the name for the directory.
+- **env**: (Required) Deployment environment name (e.g. `dev`, `prod`), used for tagging.
+- **name**: (Required) Short (NetBIOS) name for the directory, e.g. `CORP`.
 - **size**: (Optional) Defines the size of the directory. Available options are `small` and `large`. Defaults to `small`.
 - **edition**: (Optional) Determines the edition of the Simple Directory. Choose between `standard` and `premium`. Defaults to `standard`.
 - **domain_name**: (Required) Sets the domain name for the directory.

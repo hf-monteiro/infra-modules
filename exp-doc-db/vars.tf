@@ -27,12 +27,6 @@ variable "azs" {
   default = ["us-east-1a", "us-east-1b", "us-east-1c"]
 }
 
-# Default database name to be created within the DocumentDB cluster
-variable "database-name" {
-  type    = string
-  default = "docdb"
-}
-
 # Username for the master user of the DocumentDB cluster
 variable "master-user" {
   type    = string
