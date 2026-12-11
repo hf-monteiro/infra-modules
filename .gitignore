@@ -32,3 +32,6 @@ override.tf.json
 # Ignore CLI configuration files
 .terraformrc
 terraform.rc
+
+# Reusable modules: lock files belong to the root configurations that consume them
+.terraform.lock.hcl

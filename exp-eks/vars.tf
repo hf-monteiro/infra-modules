@@ -67,3 +67,9 @@ variable "max_size" {
   description = "The maximum number of worker nodes."
   default     = "5"
 }
+
+# Deployment environment, used for tagging
+variable "env" {
+  description = "The name of the environment, such as prod, dev, etc."
+  type        = string
+}
