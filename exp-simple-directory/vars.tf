@@ -8,16 +8,26 @@ variable "name" {
 
 # Directory size
 variable "size" {
-  description = "The size of directory to create. Valid values are 'small' and 'large'."
+  description = "The size of directory to create. Valid values are 'Small' and 'Large'."
   type        = string
-  default     = "small"
+  default     = "Small"
+
+  validation {
+    condition     = contains(["Small", "Large"], var.size)
+    error_message = "size must be \"Small\" or \"Large\"."
+  }
 }
 
 # Directory edition
 variable "edition" {
-  description = "The directory edition to use. Valid values are 'standard' and 'premium'."
+  description = "The directory edition, used only for MicrosoftAD directories. Valid values are 'Standard' and 'Enterprise'."
   type        = string
-  default     = "standard"
+  default     = "Standard"
+
+  validation {
+    condition     = contains(["Standard", "Enterprise"], var.edition)
+    error_message = "edition must be \"Standard\" or \"Enterprise\"."
+  }
 }
 
 # Domain name

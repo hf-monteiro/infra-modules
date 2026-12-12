@@ -6,8 +6,8 @@ This module provisions an AWS Directory Service directory (Simple AD, the provid
 
 - **env**: (Required) Deployment environment name (e.g. `dev`, `prod`), used for tagging.
 - **name**: (Required) Short (NetBIOS) name for the directory, e.g. `CORP`.
-- **size**: (Optional) Size of the directory. AWS accepts `Small` and `Large`. The default, `small`, is rejected by AWS at apply time, so set this explicitly.
-- **edition**: (Optional) Edition, which AWS only uses for Microsoft AD directories (`Standard` or `Enterprise`). Defaults to `standard`.
+- **size**: (Optional) Size of the directory, `Small` or `Large`. Defaults to `Small`.
+- **edition**: (Optional) Edition, which AWS only uses for Microsoft AD directories: `Standard` or `Enterprise`. Defaults to `Standard`.
 - **domain_name**: (Required) Sets the domain name for the directory.
 - **password**: (Required) The administrator password for the directory.
 - **vpc_id**: (Required) The VPC identifier where the directory will be deployed.

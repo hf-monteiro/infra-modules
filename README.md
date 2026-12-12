@@ -64,14 +64,14 @@ Reference a module from your Terraform configuration using the Git source:
 
 ```hcl
 module "vpc" {
-  source   = "git::https://github.com/hf-monteiro/infra-modules.git//exp-vpc?ref=v1.0.0"
+  source   = "git::https://github.com/hf-monteiro/infra-modules.git//exp-vpc?ref=v1.0.1"
   env      = var.env
   vpc-cidr = var.cidr
   vpc-name = var.vpc-name
 }
 
 module "eks" {
-  source             = "git::https://github.com/hf-monteiro/infra-modules.git//exp-eks?ref=v1.0.0"
+  source             = "git::https://github.com/hf-monteiro/infra-modules.git//exp-eks?ref=v1.0.1"
   env                = var.env
   cluster_name       = var.cluster_name
   cluster_subnet_ids = [for s in module.vpc.private-subnets : s.id]
