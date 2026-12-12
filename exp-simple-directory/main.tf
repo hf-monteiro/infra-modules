@@ -1,10 +1,10 @@
 # Provision an AWS Directory Service directory for managing identities
 resource "aws_directory_service_directory" "exp-directory" {
-  name        = var.name        # The name of the directory
-  size        = var.size        # The size of the directory (Small or Large)
-  edition     = var.edition     # The edition of the directory (Standard or Enterprise)
-  domain_name = var.domain_name # Fully qualified domain name for the directory
-  password    = var.password    # Password for the directory administrator
+  name       = var.domain_name # Fully qualified domain name for the directory
+  short_name = var.name        # Short (NetBIOS) name of the directory
+  size       = var.size        # The size of the directory (Small or Large)
+  edition    = var.edition     # The edition of the directory (Standard or Enterprise)
+  password   = var.password    # Password for the directory administrator
 
   # VPC settings for hosting the directory service
   vpc_settings {

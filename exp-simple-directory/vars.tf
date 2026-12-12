@@ -2,7 +2,7 @@
 
 # Directory name
 variable "name" {
-  description = "Name of the directory to create."
+  description = "Short (NetBIOS) name of the directory, e.g. CORP."
   type        = string
 }
 
@@ -42,4 +42,10 @@ variable "vpc_id" {
 variable "subnets" {
   description = "The subnets to use for the directory. These should be private subnets to ensure secure communication within the VPC."
   type        = list(string)
+}
+
+# Deployment environment, used for tagging
+variable "env" {
+  description = "The name of the environment, such as prod, dev, etc."
+  type        = string
 }

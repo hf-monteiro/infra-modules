@@ -4,6 +4,7 @@ This module deploys an EKS cluster and its associated resources, aligning with t
 
 #### Variables
 
+- **env**: Required. Deployment environment name (e.g. `dev`, `prod`), used for tagging.
 - **cluster_subnet_ids**: Required. Specifies the list of subnets for the EKS cluster.
 - **public_access**: _Optional_. Determines if the cluster management is accessible externally from the VPC. Defaults to false.
 - **private_access**: _Optional_. Determines if cluster management is accessible internally within the VPC. Defaults to true.

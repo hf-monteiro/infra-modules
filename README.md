@@ -1,5 +1,7 @@
 # Reusable Infrastructure Modules
 
+[![CI](https://github.com/hf-monteiro/infra-modules/actions/workflows/ci.yml/badge.svg)](https://github.com/hf-monteiro/infra-modules/actions/workflows/ci.yml)
+
 A collection of reusable Terraform modules for common AWS services. Each module is independently consumable and designed to be composed into larger environment configurations.
 
 ## Architecture
