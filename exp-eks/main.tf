@@ -123,6 +123,6 @@ resource "aws_eks_node_group" "worker-node-group" {
 }
 resource "aws_iam_openid_connect_provider" "oid-provider" {
   client_id_list  = ["sts.amazonaws.com"]
-  thumbprint_list = data.tls_certificate.eks-cert.certificates.*.sha1_fingerprint
+  thumbprint_list = data.tls_certificate.eks-cert.certificates[*].sha1_fingerprint
   url             = data.tls_certificate.eks-cert.url
 }

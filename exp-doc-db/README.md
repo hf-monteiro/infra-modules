@@ -9,7 +9,6 @@ This Terraform module provisions a DocumentDB cluster along with its instances t
 - **db_subnet_group_name**: Required. Designates the database subnet groups for the cluster.
 - **engine_version**: Required. Determines the DocumentDB engine version.
 - **azs**: _Optional_. Lists the availability zones for cluster deployment. Defaults to ["us-east-1a", "us-east-1b", "us-east-1c"].
-- **database-name**: _Optional_. Names the initial database. Defaults to "docdb".
 - **master-user**: _Optional_. Names the master database user. Defaults to "docdb".
 - **backup-period**: _Optional_. Sets the number of days for backup retention. Defaults to 7.
 - **backup-window**: _Optional_. Schedules the backup window in UTC. Defaults to "00:00-03:00".

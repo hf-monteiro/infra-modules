@@ -38,17 +38,6 @@ variable "private_subnet_numbers" {
   }
 }
 
-# Mapping for subnets designated for Kubernetes (K8s) usage
-variable "k8s-subnet-numbers" {
-  description = "Map of AZs to a number for creating private subnets to use with K8s."
-  type        = map(number)
-  default = {
-    "us-east-1a" = 7
-    "us-east-1b" = 8
-    "us-east-1c" = 9
-  }
-}
-
 # Name for an EKS cluster, relevant if deploying Kubernetes
 variable "cluster-name" {
   description = "Name of the EKS cluster if it is going to be used for K8s."
