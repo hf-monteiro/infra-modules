@@ -6,8 +6,8 @@ This Terraform module provisions a DocumentDB cluster along with its instances t
 
 - **service**: Required. Identifies the service associated with the DocumentDB cluster.
 - **env**: _Optional_. Specifies the environment for the cluster deployment. Defaults to "dev".
-- **db_subnet_group_name**: Required. Designates the database subnet groups for the cluster.
-- **engine_version**: Required. Determines the DocumentDB engine version.
+- **db_subnet_group_name**: Required. Name of an existing DB subnet group for the cluster.
+- **engine-version**: Required. Determines the DocumentDB engine version.
 - **azs**: _Optional_. Lists the availability zones for cluster deployment. Defaults to ["us-east-1a", "us-east-1b", "us-east-1c"].
 - **master-user**: _Optional_. Names the master database user. Defaults to "docdb".
 - **backup-period**: _Optional_. Sets the number of days for backup retention. Defaults to 7.
@@ -20,26 +20,8 @@ This Terraform module provisions a DocumentDB cluster along with its instances t
 
 #### Outputs
 
-- **cluster_id**: Outputs the ID of the created DocumentDB cluster.
+- **cluster-id**: Outputs the ID of the created DocumentDB cluster.
 
-## Requirements
+The master password is generated and stored in Secrets Manager by AWS (`manage_master_user_password = true`).
 
-No specific requirements.
-
-## Providers
-
-| Name | Version |
-|------|---------|
-| aws | Not specified |
-
-## Modules
-
-No external modules used.
-
-## Resources
-
-Resources utilized include AWS DocumentDB cluster and cluster instance resources.
-
-## Inputs and Outputs
-
-Detailed descriptions and defaults for all inputs and outputs are provided, ensuring clear guidance for module usage.
+Requires Terraform >= 1.5 and the AWS provider >= 5.0.

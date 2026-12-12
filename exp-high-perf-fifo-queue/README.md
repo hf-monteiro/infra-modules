@@ -1,6 +1,6 @@
 ### High Performance FIFO Queue
 
-This document details the setup of a standard SQS FIFO queue designed for high performance, detailing necessary variables and outputs.
+This module creates an SQS FIFO queue named `<queue-name>-<env>.fifo`, with a 2 KB maximum message size and 4-day retention.
 
 #### Variables
 
@@ -19,7 +19,7 @@ There are no specific requirements for this setup.
 
 | Name | Version |
 |------|---------|
-| aws | Not specified |
+| aws | >= 5.0 |
 
 ## Modules
 

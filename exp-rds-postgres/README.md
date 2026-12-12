@@ -6,15 +6,16 @@ This module provisions an RDS Postgres-compatible Aurora Database aligning with 
 
 - **subnet-group**: Required. The ID of the subnet group where the database will be created.
 - **service**: Required. Specifies the service this database is provisioned for.
-- **env**: Required. Defines the environment (e.g., dev, staging, prod) for the database.
+- **env**: _Optional_. Defaults to "lab". Defines the environment (e.g., dev, staging, prod) for the database.
 - **engine-version**: Required. Specifies the Aurora Postgres engine version.
 - **database-name**: _Optional_. Names the primary database. Defaults to "postgres".
-- **master-user**: Required. Sets the master (root) user's username.
-- ~**master-pass**: Required. The master (root) user's password.~ Deprecated as of version 1.11.0.
+- **master-user**: _Optional_. Sets the master (root) user's username. Defaults to "postgres".
 - **security-group**: Required. The ID of the security group associated with the database.
 - **snapshot-mode**: _Optional_. Enables database creation from a snapshot. Defaults to false.
 - **snapshot-id**: _Required if snapshot-mode is true._ The snapshot ID for database creation. Irrelevant if snapshot-mode is false.
 - **instance-class**: _Optional_. Determines the instance class. Defaults to "db.t4g.medium".
+
+The master password is generated and stored in Secrets Manager by AWS (`manage_master_user_password = true`), so the module takes no password input.
 
 #### Outputs
 
@@ -28,7 +29,7 @@ No specific requirements.
 
 | Name | Version |
 |------|---------|
-| [aws](#provider_aws) | Not specified |
+| [aws](#provider_aws) | >= 5.0 |
 
 ## Modules
 

@@ -1,6 +1,6 @@
 ### S3-Website
 
-This module provisions an S3 bucket configured for website hosting, enabling static website hosting features.
+This module creates an S3 bucket configured for static website hosting, with a `public-read` ACL (public access blocks disabled) and a CORS configuration.
 
 #### Variables
 
@@ -16,4 +16,4 @@ This module provisions an S3 bucket configured for website hosting, enabling sta
 
 #### Outputs
 
-- **bucket_arn**: Outputs the Amazon Resource Name (ARN) of the created bucket.
+- **bucket-arn**: Outputs the Amazon Resource Name (ARN) of the created bucket.
